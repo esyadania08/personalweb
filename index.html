@@ -1,125 +1,256 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+<link rel="stylesheet" href="style.css">
 
-    <title>Cute Snake Game</title>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <nav>
-        <div class="logo">♡ My Website</div>
+<!-- NAVIGATION -->
+<nav>
+    <div class="logo">♡ My Website</div>
 
-        <ul>
-            <li><a href="../index.html#home">Home</a></li>
-            <li><a href="../index.html#about">About</a></li>
-            <li><a href="index.html">Game</a></li>
-            <li><a href="../index.html#comment">Comment</a></li>
-            <li><a href="../index.html#contact">Contact</a></li>
-            <li><a href="../index.html#assignment">Assignment</a></li>
-        </ul>
-    </nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="gameUlar/index.html">Game</a></li>
+        <li><a href="#comment">Comment</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#assignment">Assignment</a></li>
+		
+    </ul>
+</nav>
 
-    <!-- GAME CONTAINER -->
-    <div class="container">
+<!-- HOME -->
+<section class="home" id="home">
+    <div>
+	<div class="datetime-box">
+    <h2 id="clock">00:00:00</h2>
+    <p id="date">Loading date...</p>
+</div>
+        <h1>Welcome to My Website ♡</h1>
+        <p>Hello! Welcome to my personal website.</p>
+        <p>Explore my world, discover my interests and get to know me better!</p>
+        <a href="#about" class="btn">Explore More ♡</a>
+    </div>
+</section>
 
-        <h1>🐍 Cute Snake Game</h1>
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2 class="heading">About <span>Me</span> ♡</h2>
 
-        <p class="subtitle">
-            Eat the fruit and grow your snake!
+    <div class="about-box">
+        <h2>Hello, Nice to Meet You!</h2>
+
+        <p>
+            Welcome to my personal website!
+            My name is NUR AIRISYA DANIA.
+            I am a student who loves learning new things
+            and exploring the digital world.
         </p>
 
-        <!-- SCORE -->
-        <div class="score-board">
-
-            <div class="score-box">
-                <p>⭐ Score</p>
-                <h2 id="score">0</h2>
-            </div>
-
-            <div class="score-box">
-                <p>🏆 Best Score</p>
-                <h2 id="highScore">0</h2>
-            </div>
-
-        </div>
-
-        <!-- GAME CANVAS -->
-        <div class="game-area">
-
-            <canvas id="gameCanvas"
-                width="400"
-                height="400">
-            </canvas>
-
-        </div>
-
-        <p id="message">
-            Press START to play!
+        <p>
+            My hobbies include listening to music,
+            playing games, watching movies and
+            spending time with my friends.
         </p>
 
-        <!-- BUTTONS -->
-        <div class="buttons">
-
-            <button onclick="startGame()">
-                ▶️ Start
-            </button>
-
-            <button onclick="pauseGame()">
-                ⏸️ Pause
-            </button>
-
-            <button onclick="restartGame()">
-                🔄 Restart
-            </button>
-
-        </div>
-
-        <!-- CONTROLS -->
-        <h3>🎮 Game Controls</h3>
-
-        <div class="controls">
-
-            <button onclick="changeDirection('UP')">
-                ⬆️
-            </button>
-
-            <div class="middle-controls">
-
-                <button onclick="changeDirection('LEFT')">
-                    ⬅️
-                </button>
-
-                <button onclick="changeDirection('DOWN')">
-                    ⬇️
-                </button>
-
-                <button onclick="changeDirection('RIGHT')">
-                    ➡️
-                </button>
-
-            </div>
-
-        </div>
-
-        <p class="footer">
-            Made with 💗 Enjoy Playing!
+        <p>
+            My goal is to improve my skills,
+            gain new knowledge and achieve my dreams.
         </p>
+    </div>
+</section>
 
+<!-- GAME -->
+
+<!-- COMMENT -->
+<section class="comment" id="comment">
+    <h2 class="heading">Leave a <span>Comment</span> ♡</h2>
+
+    <form id="commentForm">
+        <input type="text" id="commentName"
+        placeholder="Your Name" required>
+
+        <textarea id="commentText"
+        placeholder="Write your comment here..."
+        required></textarea>
+
+        <button type="submit">Submit Comment ♡</button>
+    </form>
+
+    <div id="commentList"></div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span> ♡</h2>
+
+    <div class="contact-box">
+        <h2>Get In Touch!</h2>
+
+        <p>Feel free to contact me.</p>
+
+        <p>📧 Email: esyadania08@icloud.com</p>
+
+        <p>📱 Phone: 01164019905</p>
+
+        <p>📍 Location: Malaysia</p>
+
+        <p>Thank you for visiting my website! ♡</p>
+    </div>
+</section>
+
+<!-- ASSIGNMENT -->
+<section id="assignment" class="assignment-section">
+  <h2>My <span class="pink-text">Assignment ♡</span></h2>
+
+  <!-- Dropdown untuk pilih assignment -->
+  <div class="dropdown-container">
+    <label for="assignmentSelect">Choose Assignment:</label>
+    <select id="assignmentSelect" onchange="tunjukAssignment()">
+      <option value="all">My Assignment</option>
+      <option value="assign1">Practical work 1 - My First Assignment</option>
+      <option value="assign2">My Resume - My Second Assignment</option>
+      
+      <!-- Tambah option baharu di sini bila ada assignment baru -->
+    </select>
+  </div>
+
+  <!-- Senarai Kad Assignment -->
+  <div class="assignment-cards">
+    <div class="card" id="assign1">
+      <h3>practical work 1</h3>
+      <p>My First Assignment</p>
+      <a href="https://esyadania08.github.io/AirisyaDania/" class="view-link">View Assignment</a>
     </div>
 
-    <!-- JAVASCRIPT -->
-    <script src="./script.js"></script>
+    <div class="card" id="assign2">
+      <h3>Assignment 02</h3>
+      <p>My Resume</p>
+      <a href="https://esyadania08.github.io/resume/" class="view-link">View Assignment</a>
+    </div>
+
+   
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>♡ NUR AIRISYA DANIA 2026 | My Personal Website ♡</p>
+    
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+// NUMBER GUESSING GAME
+let answer = Math.floor(Math.random() * 10) + 1;
+
+function playGame() {
+    let guess = Number(document.getElementById("guess").value);
+    let result = document.getElementById("gameResult");
+
+    if (guess < 1 || guess > 10 || !Number.isInteger(guess)) {
+        result.innerHTML = "Please enter a number from 1 to 10!";
+    }
+    else if (guess === answer) {
+        result.innerHTML = "Congratulations! You Win! ♡";
+    }
+    else if (guess < answer) {
+        result.innerHTML = "Too Low! Try Again ♡";
+    }
+    else {
+        result.innerHTML = "Too High! Try Again ♡";
+    }
+}
+
+function resetGame() {
+    answer = Math.floor(Math.random() * 10) + 1;
+    document.getElementById("guess").value = "";
+    document.getElementById("gameResult").innerHTML =
+    "New Game! Good Luck ♡";
+}
+
+// COMMENT SYSTEM
+document.getElementById("commentForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("commentName").value;
+    let comment = document.getElementById("commentText").value;
+
+    let newComment = document.createElement("div");
+    newComment.className = "comment-item";
+
+    let title = document.createElement("strong");
+    title.textContent = name + " ♡";
+
+    let message = document.createElement("p");
+    message.textContent = comment;
+
+    newComment.appendChild(title);
+    newComment.appendChild(message);
+
+    document.getElementById("commentList")
+    .prepend(newComment);
+
+    document.getElementById("commentForm").reset();
+
+});
+// REAL TIME DATE AND CLOCK
+function updateDateTime() {
+
+    let now = new Date();
+
+    // TIME
+    let time = now.toLocaleTimeString('en-MY', {
+        timeZone: 'Asia/Kuala_Lumpur',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+    });
+
+    // DATE
+    let date = now.toLocaleDateString('en-MY', {
+        timeZone: 'Asia/Kuala_Lumpur',
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+    });
+
+    document.getElementById("clock").innerHTML = "🕒 " + time;
+    document.getElementById("date").innerHTML = "📅 " + date;
+}
+
+// UPDATE EVERY SECOND
+updateDateTime();
+setInterval(updateDateTime, 1000);
+
+</script>
+<script>
+  function tunjukAssignment() {
+    const pilihan = document.getElementById("assignmentSelect").value;
+    const semuaKad = document.querySelectorAll(".assignment-cards .card");
+
+    semuaKad.forEach(kad => {
+      if (pilihan === "all" || kad.id === pilihan) {
+        kad.style.display = "block";
+      } else {
+        kad.style.display = "none";
+      }
+    });
+  }
+</script>
 
 </body>
 </html>
-
