@@ -1,0 +1,79 @@
+body {
+
+    background: #fff0f5;
+
+    font-family: Arial, sans-serif;
+
+    text-align: center;
+
+    color: #a64d79;
+
+}
+
+.game-container {
+
+    max-width: 500px;
+
+    margin: 40px auto;
+
+    padding: 20px;
+
+}
+
+.game-board {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+
+    margin: 25px 0;
+
+}
+
+.card {
+
+    background: #ffcce0;
+
+    border: none;
+
+    border-radius: 12px;
+
+    height: 85px;
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+}
+
+.card:hover {
+
+    background: #ffb6d5;
+
+}
+
+button, a {
+
+    background: #e88bb5;
+
+    color: white;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 20px;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+}
+
+#message {
+
+    font-weight: bold;
+
+}
