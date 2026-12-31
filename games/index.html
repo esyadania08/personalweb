@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Mini Games</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background: #fff0f5;
+
+            text-align: center;
+
+            padding: 30px 15px;
+
+        }
+
+        h1 {
+
+            color: #d66b91;
+
+        }
+
+        .games {
+
+            display: grid;
+
+            grid-template-columns: repeat(
+
+                auto-fit, minmax(220px, 1fr)
+
+            );
+
+            gap: 20px;
+
+            max-width: 800px;
+
+            margin: 30px auto;
+
+        }
+
+        .card {
+
+            background: white;
+
+            padding: 25px;
+
+            border-radius: 15px;
+
+            box-shadow: 0 4px 10px #e5b7c9;
+
+        }
+
+        a {
+
+            display: inline-block;
+
+            background: #e98caf;
+
+            color: white;
+
+            padding: 12px 25px;
+
+            border-radius: 20px;
+
+            text-decoration: none;
+
+        }
+
+        a:hover {
+
+            background: #d66b91;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>♡ My Mini Games ♡</h1>
+
+    <p>Choose your favourite game!</p>
+
+    <div class="games">
+
+        <div class="card">
+
+            <h2>🐍 Snake Game</h2>
+
+            <p>Play the classic snake game.</p>
+
+            <a href="snake/index.html">Play Now</a>
+
+        </div>
+
+        <div class="card">
+
+            <h2>🃏 Memory Card</h2>
+
+            <p>Find matching cards.</p>
+
+            <a href="memory/index.html">Play Now</a>
+
+        </div>
+
+    </div>
+
+    <a href="../index.html">Back to Home</a>
+
+</body>
+
+</html>
